@@ -4,31 +4,31 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/actionlint.yml':
-        - 'actions/checkout@v4.1.6'
-        - 'reviewdog/action-actionlint@v1.46.0'
+        - 'actions/checkout@v7.0.1'
+        - 'reviewdog/action-actionlint@v1.85.3'
     '.github/workflows/shellcheck.yml':
-        - 'actions/checkout@v4.1.6'
-        - 'reviewdog/action-shellcheck@v1.21.0'
+        - 'actions/checkout@v7.0.1'
+        - 'reviewdog/action-shellcheck@v1.36.0'
 dependencies:
-    'actions/checkout@v4.1.6':
-        ref: 'v4.1.6'
-        commit: 'sha1-a5ac7e51b41094c92402da3b24376905380afc29'
+    'actions/checkout@v7.0.1':
+        ref: 'v7.0.1'
+        commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'reviewdog/action-actionlint@v1.46.0':
-        ref: 'v1.46.0'
-        commit: 'sha1-89a03f6ba8c0a9fd238e82c075ffb34b86e40291'
+    'reviewdog/action-actionlint@v1.85.3':
+        ref: 'v1.85.3'
+        commit: 'sha1-d45c560fb3782db3d1dfa463ee1922f9ece3efa5'
         owner_id: 48765237
         repo_id: 385059686
-    'reviewdog/action-setup@v1':
-        ref: 'v1'
+    'reviewdog/action-setup@d8a7baabd7f3e8544ee4dbde3ee41d0011c3a93f':
+        ref: 'v1.5.0'
         commit: 'sha1-d8a7baabd7f3e8544ee4dbde3ee41d0011c3a93f'
         owner_id: 48765237
         repo_id: 286005511
-    'reviewdog/action-shellcheck@v1.21.0':
-        ref: 'v1.21.0'
-        commit: 'sha1-6e3a862f231c6895fbd335b70adef8f9243d5762'
+    'reviewdog/action-shellcheck@v1.36.0':
+        ref: 'v1.36.0'
+        commit: 'sha1-39385a63cdff3dd57980aa2de7b02d88b9c5a2c8'
         owner_id: 48765237
         repo_id: 211116201
         uses:
-            - 'reviewdog/action-setup@v1'
+            - 'reviewdog/action-setup@d8a7baabd7f3e8544ee4dbde3ee41d0011c3a93f'
